@@ -25,6 +25,8 @@ img/                    游標圖、網站圖示 favicon.svg／favicon-32.png／
 CNAME                   內容為 shandixme.com（GitHub Pages 自訂網域；在 Pages 設定填自訂網域時由 GitHub 建立）
 .nojekyll               讓 GitHub Pages 不經 Jekyll 處理
 README.md               英文編輯說明
+sitemap.xml             網站地圖：列出全部頁面，新增或刪除頁面時要一起改
+robots.txt              允許所有搜尋引擎與 AI 爬蟲，並指向 sitemap.xml
 docs/design-system.md   色票、字體、元件、動態規格
 ```
 
@@ -44,6 +46,15 @@ docs/design-system.md   色票、字體、元件、動態規格
 - **字體**從 Google Fonts 載入。
 - **Google Analytics（GA4）**：評估 ID `G-8T6GRHKDJ5`。每個頁面 `<head>` 的網站圖示後面有三行（一行註解、兩行 script）。新增頁面時要一起複製；拿掉時把這三行刪掉即可。目前沒有 cookie 同意視窗。
 - 外部相依只有 Google Fonts 和 Google Analytics。
+
+### 搜尋與 AI 引用（SEO／AEO／GEO）
+
+依 Google 官方說法，AI 摘要與 AI 模式不需要特殊檔案（例如 `llms.txt`）或特殊標記，重點是基本 SEO 做好、內容寫清楚。目前做法：
+
+- **每頁 `<head>`**：一句英文介紹（`meta description`，只用頁面上已有的事實）、`canonical` 網址、分享預覽（`og:*`、`twitter:card`）。首頁分享圖是 `img/og-home.jpg`（首頁上半部截圖，1200×630），About 用 `portrait.jpg`，作品頁用各自的 cover。
+- **結構化資料（JSON-LD，`</head>` 前一段 `<script type="application/ld+json">`）**：首頁是 `WebSite` + `Person`；About 是 `ProfilePage`，主體是同一個 `Person`（`@id` 為 `https://shandixme.com/#person`，含中文名辛怡澄、學歷、Placebo Studio、Instagram）；每個作品頁是 `CreativeWork`（名稱、年份、媒材、介紹、創作者）。**內容必須和頁面上看得到的一致**；改了頁面上的事實（年份、學歷、媒材）時要同步改這裡。
+- About 頁名字下方有中文名「辛怡澄」（`lang="zh-Hant"`），讓用中文名搜尋或提問的人也連得到。
+- **新增作品頁時**：複製範本後，要改它的 `<title>`、`description`、`canonical`、`og:*` 和 JSON-LD；並在 `sitemap.xml` 加一行。
 
 ## 設計規則
 
