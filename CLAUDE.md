@@ -54,7 +54,7 @@ docs/design-system.md   色票、字體、元件、動態規格
 - **每頁 `<head>`**：一句英文介紹（`meta description`，只用頁面上已有的事實）、`canonical` 網址、分享預覽（`og:*`、`twitter:card`）。首頁分享圖是 `img/og-home.jpg`（首頁上半部截圖，1200×630），About 用 `portrait.jpg`，作品頁用各自的 cover。
 - **結構化資料（JSON-LD，`</head>` 前一段 `<script type="application/ld+json">`）**：首頁是 `WebSite` + `Person`；About 是 `ProfilePage`，主體是同一個 `Person`（`@id` 為 `https://shandixme.com/#person`，含中文名辛怡澄、學歷、Placebo Studio、Instagram）；每個作品頁是 `CreativeWork`（名稱、年份、媒材、介紹、創作者）。**內容必須和頁面上看得到的一致**；改了頁面上的事實（年份、學歷、媒材）時要同步改這裡。
 - About 頁名字下方有中文名「辛怡澄」（`lang="zh-Hant"`），讓用中文名搜尋或提問的人也連得到。
-- **關鍵字方向（作者指定）**：強調「台灣／臺灣藝術家」（台北不是重點），以及跨領域藝術 interdisciplinary art、當代藝術 contemporary art、食物設計 food design、食物藝術 food art、生物藝術 bio art，中英文都要有。首頁 hello.txt 與 About 的 about.txt 各有一句看得到的中文介紹（`lang="zh-Hant"`，用「臺灣」）；首頁與 About 的 `description` 中英雙語（首頁用「台灣」、About 用「臺灣」），另有 `meta keywords`（Google 不採用，僅供其他搜尋引擎）；`Person` 加了 `nationality`、`knowsAbout`（中英關鍵字）與中英 `jobTitle`。
+- **關鍵字方向（作者指定）**：強調「台灣／臺灣藝術家」（台北不是重點），以及跨領域藝術 interdisciplinary art、當代藝術 contemporary art、食物設計 food design、食物藝術 food art、生物藝術 bio art、飲食文化研究 food culture research，中英文都要有。首頁 hello.txt 與 About 的 about.txt 各有一句看得到的中文介紹（`lang="zh-Hant"`，用「臺灣」）；首頁與 About 的 `description` 中英雙語（首頁用「台灣」、About 用「臺灣」），另有 `meta keywords`（Google 不採用，僅供其他搜尋引擎）；`Person` 加了 `nationality`、`knowsAbout`（中英關鍵字）與中英 `jobTitle`。
 - **新增作品頁時**：複製範本後，要改它的 `<title>`、`description`、`canonical`、`og:*` 和 JSON-LD；並在 `sitemap.xml` 加一行。
 
 ## 設計規則
