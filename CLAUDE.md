@@ -57,6 +57,8 @@ docs/design-system.md   色票、字體、元件、動態規格
 - About 頁名字下方有中文名「辛怡澄」（`lang="zh-Hant"`），讓用中文名搜尋或提問的人也連得到。
 - **關鍵字方向（作者指定）**：強調「台灣／臺灣藝術家」（台北不是重點），以及跨領域藝術 interdisciplinary art、當代藝術 contemporary art、食物藝術 food art、生物藝術 bio art、飲食文化研究 food culture research，中英文都要有。**不要用「食物設計 food design」**（作者 2026-12-10 要求全部拿掉，之後再次確認）。首頁與 About 另有「遊戲設計 game design」；作品頁中 Dining with You 與 Kitchen Traces 加了遊戲設計。首頁英文句子寫「Based in Taiwan.」。首頁 hello.txt 與 About 的 about.txt 各有一句看得到的中文介紹（`lang="zh-Hant"`，用「臺灣」）；首頁與 About 的 `description` 中英雙語（首頁用「台灣」、About 用「臺灣」），另有 `meta keywords`（Google 不採用，僅供其他搜尋引擎）；`Person` 加了 `nationality`、`knowsAbout`（中英關鍵字）與中英 `jobTitle`。
 - **作品頁關鍵字**：每頁 `description` 寫「by Taiwanese artist Shandi YC Hsin」，後面接一句「臺灣藝術家辛怡澄作品：…」；另有 `meta keywords`，JSON-LD 的 `CreativeWork` 有中英 `keywords`。各頁選用的關鍵字依作品性質（例如 Tourist Factory 兩件用生物藝術，State Banquet 用錄像藝術）。
+- **照片辨識（避免 AI 認錯人或配錯圖）**：大頭照與每件作品主圖的 `alt` 結尾都有「work by Shandi Yicheng Hsin (辛怡澄)」（首頁道具欄的 `data-alt` 同步）；JSON-LD 的照片是 `ImageObject`（含 caption，Kitchenette 主圖註明攝影 Sofía Victoria Rodrigo）。`sitemap.xml` 是圖片網站地圖，每頁列出該頁所有照片；新增照片或頁面時要一起加。
+- **外部介紹頁**：`Person` 的 `sameAs` 有 Instagram 與台北國際藝術村藝術家頁，`subjectOf` 有台北國際藝術村與教育部設計深耕計畫專訪；Kitchen Traces 的 `subjectOf` 是 500輯報導，Kitchenette 的 `subjectOf` 是 Medialab Matadero 專案頁。
 - **新增作品頁時**：複製範本後，要改它的 `<title>`、`description`、`canonical`、`og:*` 和 JSON-LD；並在 `sitemap.xml` 加一行。
 
 ## 設計規則
