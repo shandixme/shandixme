@@ -27,6 +27,7 @@ CNAME                   內容為 shandixme.com（GitHub Pages 自訂網域；�
 README.md               英文編輯說明
 sitemap.xml             網站地圖：列出全部頁面，新增或刪除頁面時要一起改
 robots.txt              允許所有搜尋引擎與 AI 爬蟲，並指向 sitemap.xml
+colour-consumption.html 等 7 個非 work- 開頭的作品檔名   舊 Framer 網站作品頁網址的轉址頁（GitHub Pages 會把 /colour-consumption 對到 colour-consumption.html），立刻跳到新的 work-*.html，並標註 canonical。不要刪、不要放進 sitemap.xml
 docs/design-system.md   色票、字體、元件、動態規格
 ```
 

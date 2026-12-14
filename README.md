@@ -12,6 +12,7 @@ Static site: plain HTML, CSS and two small scripts. No build step.
 - `js/intro.js` — opening animation on the home page (pixel desktop computer). To remove it, delete the two lines marked "opening animation" in the `<head>` of `index.html`
 - `img/` — cursor images, site icon (`favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`); put photos here
 - `CNAME` — tells GitHub Pages the site lives at shandixme.com
+- `colour-consumption.html`, `tourist-factory.html` and the other five pages without `work-` in their names — forward the old Framer addresses to the new project pages. Keep them.
 
 When you add or remove a page, also add or remove its line in `sitemap.xml`, and update the page's `<title>`, `description`, `canonical`, `og:` lines and the `application/ld+json` block at the end of its `<head>`.
 
